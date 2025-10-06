@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Over mij - Nikita</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+            margin: 10px;
+        }
+
+        .dark-mode {
+            background-color: #222222;
+            color: #ffffff;
+        }
+
+        header {
+            background-color: #f0f0f0;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .dark-mode header {
+            background-color: #333333;
+        }
+
+        header nav {
+            /* Используем flexbox для навигации */
+            display: flex;
+            justify-content: center;
+            margin-bottom: 10px;
+        }
+
+        header a {
+            color: blue;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        header a:hover {
+            color: red;
+        }
+
+        .theme-toggle {
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .theme-toggle:hover {
+            background-color: #0056b3;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+        }
+
+        h2 {
+            color: #333333;
+            margin-top: 20px;
+        }
+
+        .dark-mode h2 {
+            color: #ffffff;
+        }
+
+        /* Flexbox для intro: фото и текст в ряд */
+        .intro {
+            display: flex;
+            align-items: center; /* Выравниваем по центру по вертикали */
+            margin-top: 20px;
+        }
+
+        .intro img {
+            width: 150px;
+            border-radius: 50%;
+            margin-right: 20px; /* Отступ вместо gap */
+        }
+
+        .intro div {
+            flex: 1; /* Текст занимает оставшееся место */
+        }
+
+        /* Flexbox для секций: текст и фото в ряд */
+        .section {
+            display: flex;
+            justify-content: space-between; /* Текст слева, фото справа */
+            align-items: center; /* Выравниваем по центру */
+            margin-top: 20px;
+        }
+
+        .section img {
+            width: 250px;
+            height: 200px;
+            border-radius: 10px;
+            /* margin-left: 20px; */ /* Отступ для фото */
+        }
+
+        .section p {
+            flex: 1; /* Текст занимает половину места */
+            margin-right: 20px; /* Отступ от фото */
+        }
+
+        .section.vrijetijd img {
+            border: 2px solid green;
+        }
+
+        ul {
+            list-style: disc;
+            padding-left: 20px;
+        }
+
+        ul li {
+            margin: 5px 0;
+            cursor: pointer; /* Делаем кликабельным */
+        }
+
+        ul li:hover {
+            background-color: #f0f0f0;
+        }
+
+        .dark-mode ul li:hover {
+            background-color: #444444;
+        }
+
+        .clash-img {
+            width: 50px;
+            margin-left: 10px;
+            border-radius: 5px;
+        }
+
+        /* Flexbox для проектов: карточки в ряд с переносом */
+        .projects {
+            display: flex;
+            flex-wrap: wrap; /* Перенос на новую строку */
+            margin-top: 20px;
+        }
+
+        .project-card {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border: 1px solid #cccccc;
+            margin: 10px; /* Отступ вместо gap */
+            flex: 1 1 300px; /* Каждая карточка занимает минимум 300px */
+        }
+
+        .dark-mode .project-card {
+            background-color: #333333;
+        }
+
+        .project-card a {
+            color: blue;
+            text-decoration: none;
+        }
+
+        .project-card a:hover {
+            color: red;
+        }
+
+        #description {
+            margin-top: 10px;
+            font-style: italic;
+        }
+
+        footer {
+            background-color: #444444;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#intro">Over mij</a>
+            <a href="#woonplaats">Woonplaats</a>
+            <a href="#vrijetijd">Vrije tijd</a>
+            <a href="#vaardigheden">Vaardigheden</a>
+            <a href="#projecten">Projecten</a>
+            <a href="#top8">Top 8</a>
+        </nav>
+        <button class="theme-toggle">Dark mode</button>
+    </header>
+
+    <div class="container">
+        <div class="intro" id="intro">
+            <img src="photo_2025-10-02_14-14-13.jpg" alt="Foto van Nikita">
+            <div>
+                <h2>Nikita Pasenkov</h2>
+                <p>Mijn naam is Nikita Pasenkov, ik ben 17 jaar oud en ik volg de opleiding Software Development op het MBO.  
+                   Ik vind computers en programmeren super interessant.  
+                   Mijn droom is om later een succesvolle programmeur te worden.</p>
+            </div>
+        </div>
+
+        <h2 id="woonplaats">Mijn woonplaats</h2>
+        <div class="section woonplaats">
+            <p>Ik woon in Nederland, in een rustige buurt.</p>
+            <img src="Mijn woon plats.jpg" alt="Foto van mijn woonplaats">
+        </div>
+
+        <h2 id="vrijetijd">In mijn vrije tijd</h2>
+        <div class="section vrijetijd">
+            <img src="photo_2025-09-30_11-54-35.jpg" alt="Foto van mijn hobby">
+            <p>Ik ga naar de sportschool, maak muziek en speel games. Ook vind ik crypto en business interessant.</p>
+        </div>
+
+        <h2 id="vaardigheden">Wat kan ik</h2>
+        <div class="section vaardigheden">
+            <p>
+                - Ik heb simpele websites gemaakt.<br>
+                - Ik leer snel nieuwe dingen.<br>
+                - Ik wil beter worden in programmeren.
+            </p>
+            <img src="prog 999.jpg" alt="Foto van mijn vaardigheden">
+        </div>
+
+        <h2 id="projecten">Mijn projecten</h2>
+        <div class="projects">
+            <div class="project-card">
+                <h3>Portfolio Website</h3>
+                <p>Een simpele website met HTML en CSS.</p>
+                <a href="http://example.com">Bekijk project</a>
+            </div>
+            <div class="project-card">
+                <h3>To-Do App</h3>
+                <p>Een to-do lijst met JavaScript.</p>
+                <a href="http://example.com">Bekijk project</a>
+            </div>
+        </div>
+
+        <h2 id="top8">Mijn top 8</h2>
+        <ul>
+            <li data-desc="Een leuke mobiele game">Clash Royale <img src="hog pfoto.jpg" alt="Clash Royale" class="clash-img"></li>
+            <li data-desc="Een open-wereld game">GTA V</li>
+            <li data-desc="Een film over ruimte">Interstellar</li>
+            <li data-desc="Een gave serie">Game of Thrones</li>
+            <li data-desc="Krachttraining">Gym</li>
+            <li data-desc="Leren over geld">Crypto & trading</li>
+            <li data-desc="Coole muziek">Aphex Twin</li>
+            <li data-desc="Russische band">KINO</li>
+        </ul>
+        <p id="description"></p>
+    </div>
+
+    <footer>
+        <p>Copyright 2025 - Nikita Pasenkov</p>
+    </footer>
+
+    <script>
+        // Переключение темы
+        const toggleButton = document.querySelector(".theme-toggle");
+        toggleButton.addEventListener("click", function() {
+            document.body.classList.toggle("dark-mode");
+            if (document.body.classList.contains("dark-mode")) {
+                toggleButton.textContent = "Light mode";
+            } else {
+                toggleButton.textContent = "Dark mode";
+            }
+        });
+
+        // Показ описания при клике на элемент списка
+        const items = document.querySelectorAll("ul li");
+        const desc = document.getElementById("description");
+        items.forEach(function(item) {
+            item.addEventListener("click", function() {
+                desc.innerText = item.getAttribute("data-desc");
+            });
+        });
+    </script>
+</body>
+</html>
